@@ -1,0 +1,6 @@
+SDG_METADATA.csv
+SDG_DATA_NATIONAL.csv
+*.zip
+
+~*
+*.twbr

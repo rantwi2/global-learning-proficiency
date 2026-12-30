@@ -1,0 +1,22 @@
+COUNTRY_NAME,MATH.PRIMARY,READ.PRIMARY,MATH.LOWERSEC,READ.LOWERSEC,AVAILABLE_INDICATORS,PRIMARY_BOTH,LOWERSEC_BOTH
+Benin,5.5,18.6,,,2,True,False
+Burundi,5.5,1.7,,,2,True,False
+Cameroon,9.9,22.3,,,2,True,False
+Chad,1.7,4.1,,,2,True,False
+Congo,3.6,18.0,,,2,True,False
+Côte d'Ivoire,7.5,21.2,,,2,True,False
+Djibouti,1.4,7.8,,,2,True,False
+Gabon,11.0,52.5,,,2,True,False
+Guinea,7.1,17.4,,,2,True,False
+Guinea-Bissau,0.0,6.0,,,2,True,False
+Kenya,,,9.24,11.1,2,False,True
+Madagascar,4.5,4.9,,,2,True,False
+Mali,2.7,4.8,,,2,True,False
+Mauritius,,,43.52,47.95,2,False,True
+Morocco,,,16.09,12.81,2,False,True
+Nigeria,1.9,13.5,,,2,True,False
+Rwanda,,,7.7,3.85,2,False,True
+Sao Tome and Principe,0.5,20.9,,,2,True,False
+Senegal,18.5,23.4,,,2,True,False
+Togo,6.2,13.6,,,2,True,False
+Zambia,,,15.37,17.65,2,False,True

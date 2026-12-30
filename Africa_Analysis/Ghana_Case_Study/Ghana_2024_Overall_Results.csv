@@ -1,0 +1,5 @@
+INDICATOR_ID,COUNTRY_ID,YEAR,VALUE,MAGNITUDE,QUALIFIER,COUNTRY_NAME,INDICATOR_LABEL,ASSESSMENT
+MATH.G3,GHA,2024,65.55,,,Ghana,"Proportion of students in Grade 3 achieving at least a minimum proficiency level in mathematics, both sexes (%)",Grade 4 Mathematics
+MATH.PRIMARY,GHA,2024,63.62,,,Ghana,"Proportion of students at the end of primary education achieving at least a minimum proficiency level in mathematics, both sexes (%)",Grade 6 Mathematics
+READ.G3,GHA,2024,59.61,,,Ghana,"Proportion of students in Grade 3 achieving at least a minimum proficiency level in reading, both sexes (%)",Grade 4 Reading
+READ.PRIMARY,GHA,2024,72.77,,,Ghana,"Proportion of students at the end of primary education achieving at least a minimum proficiency level in reading, both sexes (%)",Grade 6 Reading

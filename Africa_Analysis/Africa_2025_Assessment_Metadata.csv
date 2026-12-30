@@ -1,0 +1,43 @@
+INDICATOR_ID,COUNTRY_ID,YEAR,TYPE,METADATA,COUNTRY_NAME_EN
+MATH.LOWERSEC,KEN,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Kenya
+MATH.LOWERSEC,MAR,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Morocco
+MATH.LOWERSEC,MUS,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Mauritius
+MATH.LOWERSEC,RWA,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Rwanda
+MATH.LOWERSEC,ZMB,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Zambia
+MATH.PRIMARY,BDI,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Burundi
+MATH.PRIMARY,BEN,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Benin
+MATH.PRIMARY,CIV,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Côte d'Ivoire
+MATH.PRIMARY,CMR,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Cameroon
+MATH.PRIMARY,COG,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Congo
+MATH.PRIMARY,DJI,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Djibouti
+MATH.PRIMARY,GAB,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Gabon
+MATH.PRIMARY,GIN,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Guinea
+MATH.PRIMARY,GNB,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Guinea-Bissau
+MATH.PRIMARY,MDG,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Madagascar
+MATH.PRIMARY,MLI,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Mali
+MATH.PRIMARY,NGA,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Nigeria
+MATH.PRIMARY,SEN,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Senegal
+MATH.PRIMARY,STP,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Sao Tome and Principe
+MATH.PRIMARY,TCD,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Chad
+MATH.PRIMARY,TGO,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 3. Grade 6,Togo
+READ.LOWERSEC,KEN,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Kenya
+READ.LOWERSEC,MAR,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Morocco
+READ.LOWERSEC,MUS,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Mauritius
+READ.LOWERSEC,RWA,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Rwanda
+READ.LOWERSEC,ZMB,2025,Source:Data sources,Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA:  https://stat.link/pe3lsg,Zambia
+READ.PRIMARY,BDI,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Burundi
+READ.PRIMARY,BEN,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Benin
+READ.PRIMARY,CIV,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Côte d'Ivoire
+READ.PRIMARY,CMR,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Cameroon
+READ.PRIMARY,COG,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Congo
+READ.PRIMARY,DJI,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Djibouti
+READ.PRIMARY,GAB,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Gabon
+READ.PRIMARY,GIN,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Guinea
+READ.PRIMARY,GNB,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Guinea-Bissau
+READ.PRIMARY,MDG,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Madagascar
+READ.PRIMARY,MLI,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Mali
+READ.PRIMARY,NGA,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Nigeria
+READ.PRIMARY,SEN,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Senegal
+READ.PRIMARY,STP,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Sao Tome and Principe
+READ.PRIMARY,TCD,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Chad
+READ.PRIMARY,TGO,2025,Source:Data sources,CONFEMEN Programme for the Analysis of Education Systems (PASEC). Students achieving at least proficiency Level 4. Grade 6,Togo

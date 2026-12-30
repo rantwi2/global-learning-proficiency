@@ -1,0 +1,87 @@
+COUNTRY_NAME_EN,MATHEMATICS,MATH_RANK,READING,READING_RANK,AVERAGE_SUBJECT_SCORE,OVERALL_RANK,REGION_GROUP
+China,96.41,1,92.71,1,94.56,1,Other country
+"China, Macao Special Administrative Region",90.27,2,84.69000000000001,3,87.48,2,Other country
+Singapore,88.81,3,85.91,2,87.36,3,Other country
+Estonia,82.83,5,82.99999999999999,5,82.91499999999999,4,Other country
+Republic of Korea,81.38,6,82.17,6,81.775,5,Other country
+"China, Hong Kong Special Administrative Region",83.02,4,78.01,9,80.515,6,Other country
+Ireland,75.77999999999999,8,83.52,4,79.64999999999999,7,Other country
+United Kingdom of Great Britain and Northern Ireland,73.59,11,80.46,7,77.025,8,Other country
+Canada,74.04,10,78.19000000000001,8,76.11500000000001,9,Other country
+Poland,74.31,9,76.12,12,75.215,10,Other country
+New Zealand,70.82000000000001,18,77.22,10,74.02000000000001,11,Other country
+Switzerland,76.76,7,71.27000000000001,21,74.01500000000001,12,Other country
+Australia,70.94999999999999,17,76.63,11,73.78999999999999,13,Other country
+Italy,68.73,21,75.61,14,72.17,14,Other country
+Austria,72.21,12,71.95,19,72.08,15,Other country
+Czechia,71.02,16,73.02,17,72.02,16,Other country
+Lithuania,71.26,15,72.3,18,71.78,17,Other country
+Finland,69.04,20,74.21,16,71.625,18,Other country
+Belgium,71.63999999999999,14,71.1,22,71.36999999999999,19,Other country
+Denmark,71.69999999999999,13,70.77000000000001,23,71.235,20,Other country
+Türkiye,64.28999999999999,32,75.86,13,70.07499999999999,21,Other country
+United States of America,64.81,29,74.30000000000001,15,69.555,22,Other country
+Portugal,64.80000000000001,30,71.60000000000001,20,68.20000000000002,23,Other country
+Sweden,66.13,26,69.05999999999999,24,67.595,24,Other country
+Spain,66.58000000000001,24,68.47,26,67.525,25,Other country
+Hungary,66.36000000000001,25,67.77,28,67.065,26,Other country
+Germany,65.55,27,68.47000000000001,25,67.01,27,Other country
+Slovakia,67.77000000000001,22,65.65,31,66.71000000000001,28,Other country
+Croatia,63.88999999999999,33,68.33,27,66.11,29,Other country
+Netherlands (Kingdom of the),70.25,19,61.48,35,65.865,30,Other country
+France,64.35,31,67.32000000000001,29,65.83500000000001,31,Other country
+Slovenia,65.14999999999999,28,64.2,32,64.675,32,Other country
+Norway,61.98,36,65.85,30,63.91499999999999,33,Other country
+Latvia,67.24,23,58.69,37,62.964999999999996,34,Other country
+Luxembourg,63.04,34,61.55,34,62.295,35,Other country
+United Arab Emirates,60.45,37,57.91,38,59.18,36,Other country
+Iceland,62.02999999999999,35,55.7,42,58.864999999999995,37,Other country
+Israel,54.06999999999999,42,59.09999999999999,36,56.584999999999994,38,Other country
+Brunei Darussalam,55.19,41,56.91999999999999,39,56.05499999999999,39,Other country
+Ukraine,54.04,43,54.57,44,54.305,40,Other country
+Malta,56.01,39,52.09,49,54.05,41,Other country
+Greece,50.40000000000001,44,56.13999999999999,41,53.27,42,Other country
+Albania,55.36,40,49.6,51,52.480000000000004,43,Other country
+Chile,40.81,58,61.81999999999999,33,51.315,44,Other country
+Romania,48.13,47,52.28999999999999,48,50.209999999999994,45,Other country
+Serbia,47.25,49,52.37,47,49.81,46,Other country
+Montenegro,44.51000000000001,51,54.70000000000001,43,49.60500000000001,47,Other country
+Uruguay,42.09,57,56.64,40,49.365,48,Other country
+Viet Nam,57.96,38,40.56,60,49.260000000000005,49,Other country
+Qatar,45.89,50,52.51,46,49.2,50,Other country
+Republic of Moldova,44.21,54,48.24,53,46.225,51,Other country
+Mauritius,43.52,55,47.95,54,45.735,52,African country
+Georgia,47.38,48,39.05,63,43.215,53,Other country
+Bulgaria,42.83000000000001,56,41.61,58,42.220000000000006,54,Other country
+Costa Rica,30.49,65,53.16,45,41.824999999999996,55,Other country
+Azerbaijan,48.43,46,34.65000000000001,67,41.540000000000006,56,Other country
+Cyprus,44.44,52,37.85,65,41.144999999999996,57,Other country
+Mongolia,48.45,45,33.27,68,40.86,58,Other country
+Thailand,40.66,59,40.66,59,40.66,59,Other country
+Kazakhstan,44.27,53,35.98,66,40.125,60,Other country
+Mexico,30.3,67,49.77,50,40.035000000000004,61,Other country
+Malaysia,34.98999999999999,60,43.8,56,39.394999999999996,62,Other country
+Brazil,28.34,69,48.76000000000001,52,38.550000000000004,63,Other country
+Colombia,29.04,68,45.55,55,37.295,64,Other country
+Saudi Arabia,32.11,61,40.18000000000001,62,36.145,65,Other country
+Peru,30.47,66,41.82,57,36.144999999999996,66,Other country
+Argentina,24.2,70,40.43000000000001,61,32.315000000000005,67,Other country
+North Macedonia,32.01,62,26.43,72,29.22,68,Other country
+Ecuador,19.84,73,38.19,64,29.015,69,Other country
+Jordan,30.82,63,26.1,73,28.46,70,Other country
+Lebanon,30.57,64,21.55,77,26.060000000000002,71,Other country
+Philippines,21.13,72,30.53,69,25.83,72,Other country
+Indonesia,16.93,77,27.1,71,22.015,73,Other country
+Tajikistan,23.54,71,18.88,79,21.21,74,Other country
+El Salvador,12.27,80,29.47,70,20.869999999999997,75,Other country
+Palestine,16.97,76,22.4,76,19.685,76,Other country
+Kyrgyzstan,18.8,74,19.85,78,19.325000000000003,77,Other country
+Paraguay,9.65,81,23.79,74,16.72,78,Other country
+Zambia,15.37,79,17.65,80,16.509999999999998,79,African country
+Dominican Republic,9.39,82,22.73,75,16.060000000000002,80,Other country
+Cambodia,18.11,75,13.37,82,15.739999999999998,81,Other country
+Morocco,16.09,78,12.81,83,14.45,82,African country
+Guatemala,7.919999999999999,84,16.84,81,12.379999999999999,83,Other country
+Kenya,9.24,83,11.1,84,10.17,84,African country
+Iraq,7.36,86,6.81,85,7.085,85,Other country
+Rwanda,7.7,85,3.85,86,5.775,86,African country

@@ -1,0 +1,87 @@
+COUNTRY_ID,COUNTRY_NAME_EN,MATCH_KEY,MATCHED_WORLD_BANK_DATA
+ALB,Albania,albania,True
+ARE,United Arab Emirates,unitedarabemirates,True
+ARG,Argentina,argentina,True
+AUS,Australia,australia,True
+AUT,Austria,austria,True
+AZE,Azerbaijan,azerbaijan,True
+BEL,Belgium,belgium,True
+BGR,Bulgaria,bulgaria,True
+BRA,Brazil,brazil,True
+BRN,Brunei Darussalam,brunei,True
+CAN,Canada,canada,True
+CHE,Switzerland,switzerland,True
+CHL,Chile,chile,True
+CHN,China,china,True
+COL,Colombia,colombia,True
+CRI,Costa Rica,costarica,True
+CYP,Cyprus,cyprus,True
+CZE,Czechia,czechia,True
+DEU,Germany,germany,True
+DNK,Denmark,denmark,True
+DOM,Dominican Republic,dominicanrepublic,True
+ECU,Ecuador,ecuador,True
+ESP,Spain,spain,True
+EST,Estonia,estonia,True
+FIN,Finland,finland,True
+FRA,France,france,True
+GBR,United Kingdom of Great Britain and Northern Ireland,unitedkingdom,True
+GEO,Georgia,georgia,True
+GRC,Greece,greece,True
+GTM,Guatemala,guatemala,True
+HKG,"China, Hong Kong Special Administrative Region",hongkongsarchina,True
+HRV,Croatia,croatia,True
+HUN,Hungary,hungary,True
+IDN,Indonesia,indonesia,True
+IRL,Ireland,ireland,True
+IRQ,Iraq,iraq,True
+ISL,Iceland,iceland,True
+ISR,Israel,israel,True
+ITA,Italy,italy,True
+JOR,Jordan,jordan,True
+KAZ,Kazakhstan,kazakhstan,True
+KEN,Kenya,kenya,True
+KGZ,Kyrgyzstan,kyrgyzstan,True
+KHM,Cambodia,cambodia,True
+KOR,Republic of Korea,korearep,True
+LBN,Lebanon,lebanon,True
+LTU,Lithuania,lithuania,True
+LUX,Luxembourg,luxembourg,True
+LVA,Latvia,latvia,True
+MAC,"China, Macao Special Administrative Region",macaosarchina,True
+MAR,Morocco,morocco,True
+MDA,Republic of Moldova,republicofmoldova,True
+MEX,Mexico,mexico,True
+MKD,North Macedonia,northmacedonia,True
+MLT,Malta,malta,True
+MNE,Montenegro,montenegro,True
+MNG,Mongolia,mongolia,True
+MUS,Mauritius,mauritius,True
+MYS,Malaysia,malaysia,True
+NLD,Netherlands (Kingdom of the),netherlands,True
+NOR,Norway,norway,True
+NZL,New Zealand,newzealand,True
+PER,Peru,peru,True
+PHL,Philippines,philippines,True
+POL,Poland,poland,True
+PRT,Portugal,portugal,True
+PRY,Paraguay,paraguay,True
+PSE,Palestine,palestine,True
+QAT,Qatar,qatar,True
+ROU,Romania,romania,True
+RWA,Rwanda,rwanda,True
+SAU,Saudi Arabia,saudiarabia,True
+SGP,Singapore,singapore,True
+SLV,El Salvador,elsalvador,True
+SRB,Serbia,serbia,True
+SVK,Slovakia,slovakia,True
+SVN,Slovenia,slovenia,True
+SWE,Sweden,sweden,True
+THA,Thailand,thailand,True
+TJK,Tajikistan,tajikistan,True
+TUR,Türkiye,turkiye,True
+UKR,Ukraine,ukraine,True
+URY,Uruguay,uruguay,True
+USA,United States of America,unitedstates,True
+VNM,Viet Nam,vietnam,True
+ZMB,Zambia,zambia,True
