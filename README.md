@@ -1,5 +1,7 @@
 # Global Learning Proficiency: World, Africa and Ghana
 
+**[View the interactive dashboard](https://public.tableau.com/shared/85KMWMTBJ?:display_count=n&:origin=viz_share_link)**
+
 **Can children read and do mathematics?** An analysis of learning proficiency across the world, Africa and Ghana, using UNESCO, World Bank and PISA 2025 data, with statistical validation and a Tableau dashboard.
 
 ![Project summary](images/project_summary.png)
