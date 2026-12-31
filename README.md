@@ -101,4 +101,4 @@ Two raw files, `SDG_DATA_NATIONAL.csv` and `SDG_METADATA.csv`, are not included 
 - Ghana's figures come from the 2024 National Standardised Test (Grades 4 and 6, private schools excluded). Many other African countries use different tests, so they are not directly comparable.
 
 ## Author
-Richy, data analyst, Ghana
+Richmond Antwi, data analyst, Ghana
