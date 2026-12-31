@@ -98,7 +98,7 @@ Two raw files, `SDG_DATA_NATIONAL.csv` and `SDG_METADATA.csv`, are not included 
 - The primary-level rows in `Global_2025_Indicator_Summary.csv` cover 16 African countries only, so they are not global averages.
 - Country averages are not weighted by population.
 - The pupil-teacher ratio data is older than the other indicators.
-- Ghana's results come from a different assessment from many other African countries, so they are not directly comparable.
+- Ghana's figures come from the 2024 National Standardised Test (Grades 4 and 6, private schools excluded). Many other African countries use different tests, so they are not directly comparable.
 
 ## Author
 Richy, data analyst, Ghana
