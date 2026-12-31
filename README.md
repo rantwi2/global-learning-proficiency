@@ -72,15 +72,15 @@ These are **associations between countries**. They do not show that any indicato
 From the repository root (needs pandas, openpyxl and scipy):
 
 ```bash
-python analysis/build_dashboard_data.py    # rebuilds data/dashboard_data.xlsx
-python analysis/lagged_correlations.py     # rebuilds the lagged correlation table
+sql analysis/build_dashboard_data.sql    # rebuilds data/dashboard_data.xlsx
+sql analysis/lagged_correlations.sql     # rebuilds the lagged correlation table
 ```
 
 ## Repository
 | Path | Contents |
 |---|---|
 | `dashboard/` | Tableau workbook |
-| `analysis/` | Python scripts |
+| `analysis/` | SQL |
 | `data/` | Tidy table behind the dashboard |
 | `images/` | Summary graphic and screenshots |
 | `Africa_Analysis/` | Coverage, comparability, results and the Ghana case study |
